@@ -6,7 +6,7 @@
 
 **Research paper:** [https://arxiv.org/pdf/2509.10272](https://arxiv.org/pdf/2509.10272)
 
-**Publication:** This dataset was presented at the 7th Bending Forum (BiFo 2026) - Biegen in Siegen, held in Germany, on 5 March 2026 ([https://biegeninsiegen.mb.uni-siegen.de/](https://biegeninsiegen.mb.uni-siegen.de/)).
+**Publication:** This dataset was presented at "*the 7th Bending Forum (BiFo 2026) - Biegen in Siegen*", held in Germany, on 5 March 2026 ([https://biegeninsiegen.mb.uni-siegen.de/](https://biegeninsiegen.mb.uni-siegen.de/)).
 
 **Zenodo:** [https://zenodo.org/records/18458823](https://zenodo.org/records/18458823)
 
