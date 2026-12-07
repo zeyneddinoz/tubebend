@@ -8,6 +8,8 @@
 
 **Publication:** This dataset was presented at the 7th Bending Forum (BiFo 2026) - Biegen in Siegen, held in Germany, on 5 March 2026 ([https://biegeninsiegen.mb.uni-siegen.de/](https://biegeninsiegen.mb.uni-siegen.de/)).
 
+**Zenodo:** [https://zenodo.org/records/18458823](https://zenodo.org/records/18458823)
+
 This repository contains a real-world dataset from 318 tube bending processes (including 3 failed cases: IDs 1, 48, and 166). The dataset is stored in a serialized Python pickle file named `experiments_process_and_results.pkl`. It is designed as a benchmark for validating and comparing the performance of machine learning and signal analysis methods. The dataset includes: <br><be>
 
 <p align="center">
